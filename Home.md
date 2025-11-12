@@ -22,3 +22,5 @@ sprint(a0, "k ase")
 ```
 y así las puedo ir enlazando... y no sólo impresión de cadenas sino números.... ansi.... etc... Voy a investigar por ese lado a ver a donde llego
 
+ok... Ya tengo una primera versión de la funcion sprint(). Funciona muy bien
+
