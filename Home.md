@@ -230,4 +230,9 @@ Binario: 1000000010000000<-----
 obijuan@JANEL:~/Develop/JANEL-RV/Monitor$
 ```
 
+Cosas que quedan por hacer: TODO:
+
+* Crear las funciones para imprimir numeros directamente en la consola. Se hace en dos fases, primero se imprime en una cadena, y luego esta cadena se envía a la consola
+* Implementación a bajo nivel de getch() --> en io. Una implementación basada en el sistema operativo y la otra en la uart
+
 
